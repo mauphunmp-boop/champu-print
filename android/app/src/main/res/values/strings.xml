@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CHAMPU Print</string>
+    <string name="accessibility_service_description">CHAMPU Print theo dõi màn hình các app food (GrabFood, ShopeeFood, BeFood) để tự động hiện popup hỏi in tem nhãn khi bạn xem chi tiết đơn hàng. Không thu thập dữ liệu cá nhân.</string>
+</resources>
